@@ -1,0 +1,12 @@
+# About this guide
+This guide will help you setting up Winget-AutoUpdate-Configurator.
+
+## Upload the ADMX/ADML template
+Before you can configure Winget-AutoUpdate-Configurator you need to deploy the Winget-AutoUpdate-Configurator ADMX templates to your Microsoft Intune envoirenment. To do this follow these instructions:
+1. Download the latest ADMX/ADML template form the [Release Page](https://github.com/Weatherlights/Winget-AutoUpdate-Intune/releases).
+2. Login to the [Microsoft Endpoint manager](https://endpoint.microsoft.com/#view/Microsoft_Intune_DeviceSettings/DevicesMenu/~/configurationProfiles) console and navigate to Devices > Configuration profiles > Import ADMX.
+3. Click the Import-Button and browse for the ADMX and ADML file downloaded in step 1.
+4. Click Next and finish the import wizard. It takes up to 2 minutes for the ADMX import to complete.
+5. Click profiles when you see that the import has finished.
+
+You can now create a new profile for Winget-AutoUpdate-Configurator by creating a profile based on the Imported Administrative templates (Preview) template.
