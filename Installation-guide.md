@@ -10,3 +10,6 @@ Before you can configure Winget-AutoUpdate-Configurator you need to deploy the W
 5. Click profiles when you see that the import has finished.
 
 You can now create a new profile for Winget-AutoUpdate-Configurator by creating a profile based on the Imported Administrative templates (Preview) template.
+
+## Deploy the Winget-AutoUpdate-Configurator client
+You can deploy the Winget-AutoUpdate-Configurator by deploying the MSI file from the [Release Page](https://github.com/Weatherlights/Winget-AutoUpdate-Intune/releases) by using an Intune LoB- or Win32-App. How this is done can you read here: [Add a Windows line-of-business app to Microsoft Intune](https://learn.microsoft.com/en-us/mem/intune/apps/lob-apps-windows)
