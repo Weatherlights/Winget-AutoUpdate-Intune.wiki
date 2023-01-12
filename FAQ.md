@@ -4,5 +4,8 @@ Winget-AutoUpdate-Configurator relies on ADMX backed policies. So everytime Micr
 
 ## Are there log files?
 Yes. There are two important log files:
-* %WINDIR%\Temp\WinGet-AutoUpdate-Configurator.log: This file contains the logs from the WinGet-AutoUpdate-Configurator .
+* %PROGRAMDATA%\WinGet-AutoUpdate-Configurator\WinGet-AutoUpdate-Configurator.log: This file contains the logs from the WinGet-AutoUpdate-Configurator.
 * %PROGRAMDATA%\Winget-AutoUpdate\logs: Here you find the Logs from WinGet-AutoUpdate.
+
+## Some applications fail to update. What can I do?
+Please check out the original [Winget-Autoupdate](https://github.com/Romanitho/Winget-AutoUpdate) project since this issue since this project is only "consuming" WAU. These kind of issues reside within Winget-Autoupdate itself.
