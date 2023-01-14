@@ -6,6 +6,9 @@ Winget-AutoUpdate-Configurator relies on ADMX backed policies. So everytime Micr
 Yes. There are two important log files:
 * %PROGRAMDATA%\WinGet-AutoUpdate-Configurator\WinGet-AutoUpdate-Configurator.log: This file contains the logs from the WinGet-AutoUpdate-Configurator.
 * %PROGRAMDATA%\Winget-AutoUpdate\logs: Here you find the Logs from WinGet-AutoUpdate.
-
+### New location with version 1.02.0003
+With version 1.02.0003 and higher you can collect log files using Intune Diagnostics. The logfiles are located in the folder FoldersFiles windir_temp_computername_log within the zip file and named:
+* %COMPUTERNAME%-winget-autoupdate-configurator.log: This file contains the logs from the WinGet-AutoUpdate-Configurator.
+* %COMPUTERNAME%-winget-autoupdate-updates.log: Here you find the Logs from WinGet-AutoUpdate.
 ## Some applications fail to update. What can I do?
 Please check out the original [Winget-Autoupdate](https://github.com/Romanitho/Winget-AutoUpdate) project since this issue since this project is only "consuming" WAU. These kind of issues reside within Winget-Autoupdate itself.
