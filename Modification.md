@@ -26,4 +26,5 @@ You can add a modification step by enabling the **Modification Configuration** p
 
 ## Sample
 The following sample will  close the VLC media player before the app is updated:
+
 `VideoLan.VLC-preinstall`,`{"StopModsProc" : [{"Process":"vlc"}]}`
