@@ -12,9 +12,18 @@ You can add a modification step by enabling the **Modification Configuration** p
 * Value: This is a single line JSON string with the corresponding modifications that should be run.
 
 ## JSON reference
-`{
-"StopModsProc" : [{"Process" : "Beginning of Process Name to Stop - optional wildcard (*) after, without .exe."}, {"Process" : "somefile" }],
-"WaitModsProc" : [{"Process" : "Beginning of Process Name to Wait for to End - optional wildcard (*) after, without .exe."}, {"Process" : "somefile" }],
-"UninstallModsApp" : [{"App" : "Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)."}, {"App" : "App Name 2" }],
-"RemoveModsLnk" : [{"Process" : "Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk."}, {"Process" : "somefile" }]
-}`
+{
+
+  > "StopModsProc" : [{"Process" : "_Beginning of Process Name to Stop - optional wildcard (*) after, without .exe._"}, {"Process" : "somefile" }],
+
+  > "WaitModsProc" : [{"Process" : "_Beginning of Process Name to Wait for to End - optional wildcard (*) after, without .exe._"}, {"Process" : "somefile" }],
+
+  > "UninstallModsApp" : [{"App" : "_Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)._"},{"App" : "App Name 2" }],
+
+  > "RemoveModsLnk" : [{"Process" : "_Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk._"}, {"Process" : "somefile" }]
+
+}
+
+## Sample
+The following sample will  close the VLC media player before the app is updated:
+`VideoLan.VLC-preinstall`,`{"StopModsProc" : [{"Process":"vlc"}]}`
