@@ -16,6 +16,5 @@ You can add a modification step by enabling the **Modification Configuration** p
 "StopModsProc" : [{"Process" : "Beginning of Process Name to Stop - optional wildcard (*) after, without .exe."}, {"Process" : "somefile" }],
 "WaitModsProc" : [{"Process" : "Beginning of Process Name to Wait for to End - optional wildcard (*) after, without .exe."}, {"Process" : "somefile" }],
 "UninstallModsApp" : [{"App" : "Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)."}, {"App" : "App Name 2" }],
-"RemoveModsLnk" : [{"Process" : "Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk."}, {"Process" : "somefile" }],
-
+"RemoveModsLnk" : [{"Process" : "Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk."}, {"Process" : "somefile" }]
 }`
