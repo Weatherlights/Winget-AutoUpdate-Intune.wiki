@@ -1,1 +1,1 @@
-Welcome to the Winget-AutoUpdate-Intune wiki!
+Welcome to the Winget-AutoUpdate-aaS wiki!
