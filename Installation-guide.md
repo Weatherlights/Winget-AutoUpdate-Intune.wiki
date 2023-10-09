@@ -16,6 +16,6 @@ You can now create a new profile for Winget-AutoUpdate-aaS by creating a profile
 You can deploy the Winget-AutoUpdate-Configurator by deploying the MSI file from the [Release Page](https://github.com/Weatherlights/Winget-AutoUpdate-Intune/releases) by using an Intune LoB- or Win32-App. How this is done can you read here: [Add a Windows line-of-business app to Microsoft Intune](https://learn.microsoft.com/en-us/mem/intune/apps/lob-apps-windows)
 
 ### Deploy using the Microsoft Store (recommended)
-You can also deploy the with he **Microsoft Store app (new)** deployment type. Simply add a new application an search for Winget-AutoUpdate-aaS.  More on how to add a Microsoft Store app can you find here: [Add Microsoft Store apps to Microsoft Intune](https://learn.microsoft.com/mem/intune/apps/store-apps-microsoft)
+You can also deploy the with he **Microsoft Store app (new)** deployment type. Simply add a new application an search for Winget-AutoUpdate-Configurator.  More on how to add a Microsoft Store app can you find here: [Add Microsoft Store apps to Microsoft Intune](https://learn.microsoft.com/mem/intune/apps/store-apps-microsoft)
 
 With the deployment using the Microsoft Store Winget-Autoupdate-aaS will also update itself automatically.
