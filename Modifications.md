@@ -20,7 +20,7 @@ You can add a modification step by enabling the **Modification Configuration** p
 
   > "UninstallModsApp" : [{"App" : "_Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)._"},{"App" : "App Name 2" }],
 
-  > "RemoveModsLnk" : [{"Shortcut" : "_Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk._"}, {"Process" : "somefile" }]
+  > "RemoveModsLnk" : [{"Shortcut" : "_Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk._"}, {"Shortcut" : "somefile" }]
 
 }
 
