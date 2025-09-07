@@ -28,9 +28,13 @@ You can add a modification step by enabling the **Modification Configuration** p
 ### Stop service
   > "StopModsSvc" : [{"Service" : "_The name of the service you want to stop._"}, {"Process" : "MyService" }],
 ### Add/Set Registry key value
-  > "AddModsReg" : [{"AddKey" : "_The registry key you want to set. Like HKLM:\SOFTWARE\App\Feature_", "AddValue" : "_The Attribute you want to set._", "AddTypeData" : "_The value for the Attribute you want to set_", "AddType" : "_The datatype of the attribute._" }]
+  > "AddModsReg" : [{"AddKey" : "_The registry key you want to set. Like HKLM:\SOFTWARE\App\Feature_", "AddValue" : "_The Attribute you want to set._", "AddTypeData" : "_The value for the Attribute you want to set._", "AddType" : "_The datatype of the attribute._" }, {"AddKey" : "HKLM:\SOFTWARE\App\Feature_", "AddValue" : "MyAttribute", "AddTypeData" : "MyValue", "AddType" : "string" }]
 ### Remove registry key value
-  > "RemoveModsReg" : [{"DelKey" : "_The registry key of the attribute you want to remove_", "DelValue" : "_The Attribute you want to remove._"}]
+  > "RemoveModsReg" : [{"DelKey" : "_The registry key of the attribute you want to remove._", "DelValue" : "_The Attribute you want to remove._"}]
+### Remove file
+  > "RemoveModsFile" : [{"File" : "_Path to the file you want to remove._"}, {"File" : "c:\Myfile.txt"} ]
+### Rename file
+  > "RenameModsFile" : [{"RenFile" : "_Path to the file you want to rename._", "NewName" : "_The new name of the file._"}]
 
 }
 
