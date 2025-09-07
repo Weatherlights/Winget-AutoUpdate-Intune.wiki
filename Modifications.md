@@ -13,23 +13,23 @@ You can add a modification step by enabling the **Modification Configuration** p
 
 ## JSON reference
 {
-
+### Stop process
   > "StopModsProc" : [{"Process" : "_Beginning of Process Name to Stop - optional wildcard (*) after, without .exe._"}, {"Process" : "somefile" }],
-
+### Wait for process
   > "WaitModsProc" : [{"Process" : "_Beginning of Process Name to Wait for to End - optional wildcard (*) after, without .exe._"}, {"Process" : "somefile" }],
-
-  > "UninstallModsApp" : [{"wingetid" : "_Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)._"},{"App" : "App Name 2" }],
-
+### Uninstall app
+  > "UninstallModsApp" : [{"App" : "_Beginning of App Name string to Silently Uninstall (MSI/NSIS/INNO/EXE with defined silent uninstall in registry)._"},{"App" : "App Name 2" }],
+### Install app from Winget
   > "InstallWingetID" : [{"wingetid" : "_The Id of the Winget app you want to install_"},{"App" : "MyApp.MyApp" }],
-
+### Uninstall app from Winget
   > "UninstallWingetID" : [{"App" : "_The Id of the Winget app you want to remove_"},{"App" : "MyApp.MyApp" }],
-
+### Remove Shortcut
   > "RemoveModsLnk" : [{"Shortcut" : "_Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk._"}, {"Shortcut" : "somefile" }],
-
+### Stop service
   > "StopModsSvc" : [{"Service" : "_The name of the service you want to stop._"}, {"Process" : "MyService" }],
-
+### Add/Set Registry key value
   > "AddModsReg" : [{"AddKey" : "_The registry key you want to set. Like HKLM:\SOFTWARE\App\Feature_", "AddValue" : "_The Attribute you want to set._", "AddTypeData" : "_The value for the Attribute you want to set_", "AddType" : "_The datatype of the attribute._" }]
-
+### Remove registry key value
   > "RemoveModsReg" : [{"DelKey" : "_The registry key of the attribute you want to remove_", "DelValue" : "_The Attribute you want to remove._"}]
 
 }
