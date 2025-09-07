@@ -22,6 +22,8 @@ You can add a modification step by enabling the **Modification Configuration** p
 
   > "RemoveModsLnk" : [{"Shortcut" : "_Beginning of Desktop Link Name to Remove - optional wildcard (*) after, without .lnk._"}, {"Shortcut" : "somefile" }]
 
+  > "AddModsReg" : [{"AddKey" : "_The registry key you want to set. Like HKLM:\SOFTWARE\App\Feature_", "AddValue" : "_The Attribute you want to set._", "AddTypeData" : "_The value for the Attribute you want to set_", "AddType" : "_The datatype of the attribute._" }]
+
 }
 
 ## Sample
